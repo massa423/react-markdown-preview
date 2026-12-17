@@ -5598,9 +5598,9 @@ eslint-plugin-jest@^25.3.0:
     "@typescript-eslint/experimental-utils" "^5.0.0"
 
 eslint-plugin-jest@^29.0.0:
-  version "29.18.0"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-jest/-/eslint-plugin-jest-29.18.0.tgz#5e513f0412a22835105c4f25ec7ca2f58c90693a"
-  integrity sha512-5EPllwixIzPxZD8DRDzoQCKybLl/z+/FtUlu835dVimSWnnuGWN6v1NI2SxqccTFqwIfvkZ3iHqD+HKu1Xpc/g==
+  version "29.18.1"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-jest/-/eslint-plugin-jest-29.18.1.tgz#a2ca446bb0e06a582ed33b0f299470c80258b3b7"
+  integrity sha512-S+EMS6v5/Rx1NRb1ysbNeOWcd5JQ1AkyPfGEQceyN17/7spcL1NeTF06U+ctGDJpAf2QpVfcslWKa9DfAdcWWQ==
   dependencies:
     "@typescript-eslint/utils" "^8.0.0"
 
